@@ -1,0 +1,45 @@
+{
+  "Car/Easy": {
+    "AP40": 99.52,
+    "n_gt": 807
+  },
+  "Car/Moderate": {
+    "AP40": 97.0,
+    "n_gt": 2091
+  },
+  "Car/Hard": {
+    "AP40": 93.07,
+    "n_gt": 2873
+  },
+  "Pedestrian/Easy": {
+    "AP40": 88.33,
+    "n_gt": 291
+  },
+  "Pedestrian/Moderate": {
+    "AP40": 81.91,
+    "n_gt": 473
+  },
+  "Pedestrian/Hard": {
+    "AP40": 77.25,
+    "n_gt": 570
+  },
+  "Cyclist/Easy": {
+    "AP40": 95.39,
+    "n_gt": 91
+  },
+  "Cyclist/Moderate": {
+    "AP40": 86.87,
+    "n_gt": 138
+  },
+  "Cyclist/Hard": {
+    "AP40": 83.24,
+    "n_gt": 155
+  },
+  "mAP/Easy": 94.41,
+  "mAP/Moderate": 88.59,
+  "mAP/Hard": 84.52,
+  "tag": "board08_Dp_cvh_eval_val",
+  "n_images": 1000,
+  "split": "splits/eval_val.txt",
+  "engine": "kitti_object_eval_python (official devkit port)"
+}

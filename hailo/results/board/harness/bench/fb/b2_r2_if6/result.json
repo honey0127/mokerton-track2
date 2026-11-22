@@ -1,0 +1,91 @@
+{
+ "team": "IBIZAGO",
+ "harness_version": "0.9.0-draft",
+ "elapsed_s": 120.01,
+ "iterations": 66309,
+ "throughput_per_s": 552.5404,
+ "cold_start_s": 1.453,
+ "latency_ms": {
+  "total": {
+   "n": 66309,
+   "p50": 10.136,
+   "p90": 12.132,
+   "p99": 13.332,
+   "min": 9.274,
+   "max": 16.024,
+   "mean": 10.425
+  },
+  "pre": {
+   "n": 66309,
+   "p50": 1.498,
+   "p90": 2.177,
+   "p99": 3.533,
+   "min": 1.256,
+   "max": 6.168,
+   "mean": 1.668
+  },
+  "infer": {
+   "n": 66309,
+   "p50": 7.042,
+   "p90": 7.384,
+   "p99": 8.751,
+   "min": 5.241,
+   "max": 10.972,
+   "mean": 7.132
+  },
+  "post": {
+   "n": 66309,
+   "p50": 1.429,
+   "p90": 1.753,
+   "p99": 2.284,
+   "min": 0.662,
+   "max": 3.955,
+   "mean": 1.357
+  }
+ },
+ "per_minute": [
+  {
+   "minute": 0,
+   "n": 32675,
+   "p50": 10.137,
+   "p99": 13.36,
+   "temp_max": 54.0,
+   "cpu_khz_min": 1900000
+  },
+  {
+   "minute": 1,
+   "n": 33634,
+   "p50": 10.134,
+   "p99": 13.304,
+   "temp_max": 55.1,
+   "cpu_khz_min": 1900000
+  }
+ ],
+ "latency_drift_last_over_first": 0.9997,
+ "peak_rss_mb": 231.2,
+ "temp_max_c": 55.1,
+ "temp_start_c": 48.5,
+ "cpu_khz_min": 1900000,
+ "reported_time_over_elapsed": 5.7604,
+ "quality_reported": {},
+ "malformed_lines": 0,
+ "child_exit_code": 0,
+ "needed_sigkill": false,
+ "env_after": {
+  "temp": {
+   "ok": true,
+   "rc": 0,
+   "raw": "temp=52.1'C"
+  },
+  "clock_arm": {
+   "ok": true,
+   "rc": 0,
+   "raw": "frequency(0)=1600020224"
+  },
+  "throttled": {
+   "ok": true,
+   "rc": 0,
+   "raw": "throttled=0x0"
+  }
+ }
+}

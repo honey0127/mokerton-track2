@@ -1,0 +1,45 @@
+{
+  "Car/Easy": {
+    "AP40": 99.8,
+    "n_gt": 390
+  },
+  "Car/Moderate": {
+    "AP40": 95.25,
+    "n_gt": 1076
+  },
+  "Car/Hard": {
+    "AP40": 91.84,
+    "n_gt": 1497
+  },
+  "Pedestrian/Easy": {
+    "AP40": 95.19,
+    "n_gt": 140
+  },
+  "Pedestrian/Moderate": {
+    "AP40": 87.82,
+    "n_gt": 241
+  },
+  "Pedestrian/Hard": {
+    "AP40": 83.89,
+    "n_gt": 272
+  },
+  "Cyclist/Easy": {
+    "AP40": 94.89,
+    "n_gt": 46
+  },
+  "Cyclist/Moderate": {
+    "AP40": 88.38,
+    "n_gt": 80
+  },
+  "Cyclist/Hard": {
+    "AP40": 83.34,
+    "n_gt": 91
+  },
+  "mAP/Easy": 96.63,
+  "mAP/Moderate": 90.48,
+  "mAP/Hard": 86.36,
+  "tag": "board08_Dp_holdout",
+  "n_images": 500,
+  "split": "splits/holdout.txt",
+  "engine": "kitti_object_eval_python (official devkit port)"
+}

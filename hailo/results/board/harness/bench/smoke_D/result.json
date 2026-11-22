@@ -1,0 +1,83 @@
+{
+ "team": "test",
+ "harness_version": "0.9.0-draft",
+ "elapsed_s": 60.01,
+ "iterations": 24078,
+ "throughput_per_s": 401.2547,
+ "cold_start_s": 3.256,
+ "latency_ms": {
+  "total": {
+   "n": 24078,
+   "p50": 32.304,
+   "p90": 33.073,
+   "p99": 34.269,
+   "min": 11.148,
+   "max": 37.118,
+   "mean": 32.285
+  },
+  "pre": {
+   "n": 24078,
+   "p50": 1.811,
+   "p90": 2.115,
+   "p99": 2.787,
+   "min": 1.564,
+   "max": 4.159,
+   "mean": 1.876
+  },
+  "infer": {
+   "n": 24078,
+   "p50": 8.436,
+   "p90": 8.945,
+   "p99": 9.974,
+   "min": 6.438,
+   "max": 11.995,
+   "mean": 8.425
+  },
+  "post": {
+   "n": 24078,
+   "p50": 0.8,
+   "p90": 1.1,
+   "p99": 1.485,
+   "min": 0.472,
+   "max": 2.915,
+   "mean": 0.843
+  }
+ },
+ "per_minute": [
+  {
+   "minute": 0,
+   "n": 24078,
+   "p50": 32.304,
+   "p99": 34.269,
+   "temp_max": 55.6,
+   "cpu_khz_min": 2400000
+  }
+ ],
+ "latency_drift_last_over_first": null,
+ "peak_rss_mb": 445.5,
+ "temp_max_c": 55.6,
+ "temp_start_c": 44.1,
+ "cpu_khz_min": 2400000,
+ "reported_time_over_elapsed": 12.9546,
+ "quality_reported": {},
+ "malformed_lines": 0,
+ "child_exit_code": 0,
+ "needed_sigkill": false,
+ "env_after": {
+  "temp": {
+   "ok": true,
+   "rc": 0,
+   "raw": "temp=52.7'C"
+  },
+  "clock_arm": {
+   "ok": true,
+   "rc": 0,
+   "raw": "frequency(0)=2400037120"
+  },
+  "throttled": {
+   "ok": true,
+   "rc": 0,
+   "raw": "throttled=0x0"
+  }
+ }
+}
