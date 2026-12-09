@@ -17,13 +17,13 @@ cd "$(dirname "$(readlink -f "$0")")"
 MODEL="${MODEL:-D}"
 MODE="${MODE:-pipeline}"
 RATE="${RATE:-0}"
-PRELOAD="${PRELOAD:-200}"
-PY="${PY:-$HOME/venv/bin/python}"
+PRELOAD="${PRELOAD:-50}"
+PY="${PY:-$HOME/venv_hl/bin/python}"
 [ -x "$PY" ] || PY=python3
 
 case "$MODEL" in
   B) HEF=hailo/hef/B_1280x384.hef; SZ=1280x384 ;;
-  D) HEF=hailo/hef/D_640x192.hef;  SZ=640x192 ;;
+  D) HEF=hailo/hef/D_640x192_perfmax.hef;  SZ=640x192 ;;
   *) echo "MODEL 은 B 또는 D" >&2; exit 2 ;;
 esac
 
@@ -31,4 +31,4 @@ esac
 # shellcheck disable=SC2086
 exec "$PY" -u hailo/08_harness_run.py --hef "$HEF" --imgsz "$SZ" \
     --images "${IMAGES:-data/kitti/training/image_2}" --split "${SPLIT:-splits/holdout.txt}" \
-    --mode "$MODE" --rate "$RATE" --preload "$PRELOAD" ${EXTRA:-}
+    --mode "$MODE" --rate "$RATE" --preload "$PRELOAD" ${EXTRA:---rgb cv2 --inflight 4}
